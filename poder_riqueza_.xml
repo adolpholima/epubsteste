@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ONIXMessage release="3.0">
+
+  <Header>
+    <Sender>
+      <SenderName>Editora Gente</SenderName>
+      <EmailAddress>seu-email@editoragente.com.br</EmailAddress>
+    </Sender>
+    <SentDateTime>20260803T150000Z</SentDateTime>
+  </Header>
+
+  <Product>
+
+    <RecordReference>9786555446876</RecordReference>
+
+    <NotificationType>03</NotificationType>
+
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9786555446876</IDValue>
+    </ProductIdentifier>
+
+    <DescriptiveDetail>
+
+      <ProductComposition>00</ProductComposition>
+
+      <!-- Ebook EPUB -->
+      <ProductForm>ED</ProductForm>
+      <ProductFormDetail>E101</ProductFormDetail>
+
+      <!-- Texto -->
+      <ProductContentType>01</ProductContentType>
+
+      <TitleDetail>
+        <TitleType>01</TitleType>
+
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>Poder e riqueza</TitleText>
+          <Subtitle>120 ensinamentos judaicos e cristãos para construir fortuna duradoura</Subtitle>
+        </TitleElement>
+
+      </TitleDetail>
+
+      <Contributor>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Paulo Vieira</PersonName>
+        <PersonNameInverted>Vieira, Paulo</PersonNameInverted>
+      </Contributor>
+
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>por</LanguageCode>
+      </Language>
+
+      <Extent>
+        <ExtentType>11</ExtentType>
+        <ExtentValue>256</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+
+    </DescriptiveDetail>
+
+    <CollateralDetail>
+
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text>
+          Você não nasceu para sobreviver. Seu chamado é para prosperar. Em Poder e riqueza, Paulo Vieira une fé e ação para transformar sua mentalidade financeira e sua identidade espiritual. A profundidade bíblica e as ações intencionais que esta obra inspira vão guiá-lo em 120 dias de cura e mudança de mentalidade, para que sua conta bancária finalmente reflita a herança do Reino que você carrega e merece. Viver no aperto, adiando seus objetivos e normalizando um caos financeiro nunca foi o plano de Deus para sua vida. Deus deseja que você tenha poder, recursos e autoridade, mas só entrega isso a quem está pronto para governar.
+        </Text>
+      </TextContent>
+
+      <!-- Capa -->
+      <SupportingResource>
+
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://editoragente.vtexassets.com/arquivos/ids/156881-1600-1600?v=639032491362530000&amp;width=1600&amp;height=1600&amp;aspect=true</ResourceLink>
+        </ResourceVersion>
+
+      </SupportingResource>
+
+      <!-- EPUB -->
+      <SupportingResource>
+
+        <ResourceContentType>28</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>02</ResourceMode>
+
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://editoragente-my.sharepoint.com/:u:/g/personal/adolpho_lima_editoragente_com_br/IQC19pLGLX0aQ6Va3JB9ZFZ3AXWUScH6gkMmEZZXD2xusrU?e=xNaGKX&amp;download=1</ResourceLink>
+        </ResourceVersion>
+
+      </SupportingResource>
+
+    </CollateralDetail>
+
+    <PublishingDetail>
+
+      <Imprint>
+        <ImprintName>Editora Gente</ImprintName>
+      </Imprint>
+
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherName>Editora Gente</PublisherName>
+      </Publisher>
+
+      <PublishingStatus>04</PublishingStatus>
+
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260210</Date>
+      </PublishingDate>
+
+    </PublishingDetail>
+
+    <ProductSupply>
+
+      <SupplyDetail>
+
+        <Supplier>
+          <SupplierRole>01</SupplierRole>
+          <SupplierName>Editora Gente</SupplierName>
+        </Supplier>
+
+        <ProductAvailability>20</ProductAvailability>
+
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>99.90</PriceAmount>
+          <CurrencyCode>BRL</CurrencyCode>
+        </Price>
+
+      </SupplyDetail>
+
+    </ProductSupply>
+
+  </Product>
+
+</ONIXMessage>
